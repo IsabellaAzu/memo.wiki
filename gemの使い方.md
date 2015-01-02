@@ -1,7 +1,19 @@
 
-## gemの使い方
+
+
+## インストールしたgemの使い方メモ  
+  
+> index
+<a href="#a1">1. rack-mini-profiler</a>  
+<a href="#a2">2. xxx</a>  
+
+
+<a id="a1"></a>  
+### 1. rack-mini-profiler
+http://qiita.com/kadoppe/items/6ce36a21d829585dd319
 
 ##### 計測結果がWebページに表示されないようにする
+
 ![](http://i.gyazo.com/208c8f8c53450f2bbc680dce15dca811.png)  
 
 * パラメーター  
@@ -18,4 +30,8 @@ if defined?(Rack::MiniProfiler)
   Rack::MiniProfiler.config.auto_inject = false  
 end  
 ```
+
+<a id="a2"></a>  
+### 2. xxx  
+
 
