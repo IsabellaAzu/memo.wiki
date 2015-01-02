@@ -1,6 +1,6 @@
 
 ##### 計測結果がWebページに表示されないようにする
-
+![](http://gyazo.com/208c8f8c53450f2bbc680dce15dca811)  
 ![](data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAUMAAACLCAIAAAB0nWw9AAAj3UlEQVR42uyde3dcR5W39RX8RbLe
 YbGAfwLjcJnFYOI3IbAgcYxtEuGxc1EYMkjzjxJnBPEaQZAA02HSUrBQohVZY6TJTIfQtvqili3b
 kuMOyK9brdP30/e2WhG0J9ZC7/OrI3dkS45jBRtMzlbrnKpdu3ZVKf3Urqo+7bQUKpVSoVgoVArF
@@ -179,5 +179,4 @@ if defined?(Rack::MiniProfiler)
   Rack::MiniProfiler.config.auto_inject = false  
 end  
 ```
-
 
