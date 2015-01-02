@@ -1,20 +1,4 @@
 
-##### 計測結果がWebページに表示されないようにする
-![](http://i.gyazo.com/208c8f8c53450f2bbc680dce15dca811.png)  
-
-
-* パラメーター  
-　・計測結果を非表示にする（セッションが有効な間はずっと表示されない）  
-　　http://localhost:3000/projects/1?pp=disable  
-　・再度表示させたい場合  
-　　http://localhost:3000/projects/1?pp=enable  
-
-* 設定 
-
-> config/initializers/mini_profiler.rb  
-```
-if defined?(Rack::MiniProfiler)  
-  Rack::MiniProfiler.config.auto_inject = false  
-end  
-```
+>index  
+<a href="">g</a>
 
